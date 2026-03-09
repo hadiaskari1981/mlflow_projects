@@ -56,6 +56,11 @@ python -m venv .venv
 source .venv/bin/activate
 pip install -U pip
 pip install mlflow scikit-learn
+```
+
+## Projects
+### Logistic Regression
+```
 python logistic_regression.py
 ```
 
